@@ -1,10 +1,10 @@
 import random
 
-secret = random.randint(1, 20)
+secret = random.randint(1, 100)
 essais = 0
 reponse = 0
 
-print("J'ai choisi un nombre entre 1 et 20.")
+print("J'ai choisi un nombre entre 1 et 100.")
 
 while reponse != secret:
     reponse = int(input("Ton essai : "))
