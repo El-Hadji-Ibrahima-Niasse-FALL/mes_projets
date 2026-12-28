@@ -6,6 +6,6 @@ moyenne = (note1 + note2) / 2
 print(prenom, "ta moyenne est", moyenne)
 
 if moyenne >= 10:
-    print("Bravo, tu as réussi !")
+    print("Félicitations, tu as réussi !")
 else:
     print("Courage, tu vas y arriver !")
